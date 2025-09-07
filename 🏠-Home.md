@@ -36,11 +36,6 @@ cd sysinfo
 
 </details>
 
----
-
-> [!WARNING]
-> ⚠️ The unstable branch may have bugs or half-finished features. Use at your own risk.
-
 <details>
 <summary>Unstable (testing branch)</summary>
   
@@ -62,3 +57,12 @@ cd sysinfo
 ```
 
 </details>
+
+---
+
+> [!WARNING]
+> ⚠️ The unstable branch may have bugs or half-finished features. Use at your own risk.
+
+> [!TIP]
+> **Security conscious?** You can review the installer script [here](https://raw.githubusercontent.com/quantumvoid0/sysinfo/refs/heads/main/setup.sh) before running it.
+
