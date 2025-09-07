@@ -30,6 +30,7 @@ Commands: <arg1>
   board    : motherboard info
   init     : init system info
   proc     : list all processes
+  ping     : check latency
   me       : user info
 
 Commands: [arg2]
