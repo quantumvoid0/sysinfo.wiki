@@ -31,6 +31,7 @@ Commands: <arg1>
   init     : init system info
   proc     : list all processes
   ping     : check latency
+  editor   : editor name (only if $EDITOR var is set)
   me       : user info
 
 Commands: [arg2]
