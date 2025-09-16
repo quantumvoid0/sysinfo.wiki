@@ -32,6 +32,10 @@ Commands: <arg1>
   proc     : list all processes
   ping     : check latency
   editor   : editor name (only if $EDITOR var is set)
+  lang     : returns LANG var
+  language : returns language
+  region   : returns region
+  encoding : returns encoding
   me       : user info
 
 Commands: [arg2]
