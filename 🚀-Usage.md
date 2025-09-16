@@ -2,6 +2,8 @@
 
 - if you have any doubts from below , feel free to open an issue or discussion.
 
+---
+
 ## ⚙️ sys
 
 ```
@@ -67,6 +69,8 @@ Examples:
 
 - in your terminal you can check your system info by starting with `sys` **followed by the command list above**
 
+---
+
 ## 🖥️ live
 
 - To open live mode , just type in `sys live` into your terminal
@@ -74,6 +78,8 @@ Examples:
 - use your **⬅️ left and ➡️ right arrow keys** to swtich selection (read the status bar below to see current selection)
 - you can move up and down current selection with **⬆️ up and ⬇️ down arrow keys**
 - press **`q` to quit**
+
+---
 
 ## 🎨 fetch
 
@@ -121,4 +127,4 @@ Examples:
 ```
 - supported colors as of now are : red , green , yellow , blue , magenta , cyan & white.
 
-
+---
