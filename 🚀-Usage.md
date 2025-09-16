@@ -38,6 +38,10 @@ Commands: <arg1>
   encoding : returns encoding
   me       : user info
 
+  update         : update current version to the latest
+  version  	 : installed sysinfo version
+  version-latest : latest available sysinfo version
+
 Commands: [arg2]
   ram [total/used/left]      : ram info
   swap [total/used/left]     : swap info
