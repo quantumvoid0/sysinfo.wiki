@@ -38,6 +38,7 @@ Commands: <arg1>
   language : returns language
   region   : returns region
   encoding : returns encoding
+  drives   : drive info
   me       : user info
 
   update         : update current version to the latest
