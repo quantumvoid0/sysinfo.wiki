@@ -99,7 +99,7 @@ Examples:
 ---
 
 > [!IMPORTANT]
->  **The `sys fetch` , `sys proc`, `sys version-latest`, `sys update` & `sys live` arguments do not work with fetch so dont include it here as it will only break the application** 
+>  **The `sys fetch` , `sys proc`, `sys version-latest`, `sys update`, `sys drives` & `sys live` arguments do not work with fetch so dont include it here as it will only break the application** 
 
 ---
 
