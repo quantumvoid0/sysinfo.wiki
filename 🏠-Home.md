@@ -8,7 +8,8 @@
   - linux
   - gcc
   - ncurses
- 
+  - nerd fonts icons
+  
 ---
 
 ## 💾 Installation & Uninstallation
