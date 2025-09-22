@@ -127,5 +127,17 @@ Examples:
 }
 ```
 - supported colors as of now are : red , green , yellow , blue , magenta , cyan & white.
+- you can also use custom icons for the fetch like so,
+```json
+{
+  "commands": ["kernel","ram used val"],
+  "colors": {
+    "ascii": "blue",
+  },
+  "icons": {
+    "kernel": "",
+    "ram used val": ""
+}
+```
 
 ---
