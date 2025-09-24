@@ -5,11 +5,70 @@
 
 ## 😃 Dependencies
 - dependencies are as listed below :
-  - linux
+  - linux (https://kernel.org)
   - gcc
   - ncurses
-  - nerd fonts icons
-  
+  - nerd fonts icons (https://www.nerdfonts.com)
+
+**Below contains instructions to install `gcc` and `ncurses` on some distros**
+
+<details><summary>Gentoo</summary>
+
+```
+sudo emerge -aK sys-libs/ncurses sys-devel/gcc
+```
+</details>
+
+<details><summary>Debian/Mx/Kali/Zorin/PopOS/Mint/Elementary</summary>
+
+```
+sudo apt install libncurses5-dev libncursesw5-dev build-essential
+```
+</details>
+
+<details><summary>RedHat/Fedora</summary>
+
+```
+sudo dnf install gcc ncurses-devel
+```
+</details>
+
+<details><summary>Arch/Manjaro/Artix/CachyOS/Endeavour</summary>
+
+```
+sudo pacman -Syu base-devel ncurses
+```
+</details>
+
+<details><summary>Slackware</summary>
+
+```
+sudo slackpkg install gcc ncurses
+```
+</details>
+
+<details><summary>OpenSUSE</summary>
+
+```
+sudo zypper install gcc ncurses-devel
+```
+</details>
+
+<details><summary>Void</summary>
+
+```
+sudo xbps-install -S gcc ncurses
+```
+</details>
+
+<details><summary>Alpine</summary>
+
+```
+sudo apk add gcc ncurses-dev musl-dev
+```
+</details>
+
+
 ---
 
 ## 💾 Installation & Uninstallation
